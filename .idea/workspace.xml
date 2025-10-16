@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="05fa0d61-874e-4e87-a5f6-149ba3a0bf58" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/2DGP-Drill-08.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/2DGP-Drill-08.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lecture09_Character_Controller_2/boy.py" beforeDir="false" afterPath="$PROJECT_DIR$/Lecture09_Character_Controller_2/boy.py" afterDir="false" />
-    </list>
+    <list default="true" id="05fa0d61-874e-4e87-a5f6-149ba3a0bf58" name="Changes" comment="AutoRun 상태에서 사용할 Scale_Factor, Speed_Factor, 탈출에 이용할 start_time 변수 추가" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,6 +41,7 @@
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
@@ -73,8 +69,33 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760595846308</updated>
-      <workItem from="1760613402714" duration="1567000" />
+      <workItem from="1760613402714" duration="1896000" />
     </task>
+    <task id="LOCAL-00001" summary="AutoRun 상태 제작을 위한 Idle 복제">
+      <option name="closed" value="true" />
+      <created>1760615113349</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1760615113349</updated>
+    </task>
+    <task id="LOCAL-00002" summary="boy 객체에 상태 전환 테이블 업데이트">
+      <option name="closed" value="true" />
+      <created>1760615233709</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760615233709</updated>
+    </task>
+    <task id="LOCAL-00003" summary="AutoRun 상태에서 사용할 Scale_Factor, Speed_Factor, 탈출에 이용할 start_time 변수 추가">
+      <option name="closed" value="true" />
+      <created>1760615309138</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1760615309138</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -90,6 +111,12 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="AutoRun 상태 제작을 위한 Idle 복제" />
+    <MESSAGE value="boy 객체에 상태 전환 테이블 업데이트" />
+    <MESSAGE value="AutoRun 상태에서 사용할 Scale_Factor, Speed_Factor, 탈출에 이용할 start_time 변수 추가" />
+    <option name="LAST_COMMIT_MESSAGE" value="AutoRun 상태에서 사용할 Scale_Factor, Speed_Factor, 탈출에 이용할 start_time 변수 추가" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/2DGP_Drill_08$main.coverage" NAME="main 커버리지 결과" MODIFIED="1760614977450" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Lecture09_Character_Controller_2" />

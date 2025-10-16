@@ -27,13 +27,15 @@ class AutoRun:
         self.boy = boy
         self.scale_factor = 100
         self.speed_factor = 5
-        self.start_time = get_time()
 
     def enter(self, e):
         self.boy.dir = 1
-        self.boy.wait_time = get_time()
+        self.start_time = get_time()
 
     def exit(self, e):
+        self.scale_factor = 100
+        self.speed_factor = 5
+        self.boy.y = 90
         pass
 
     def do(self):
