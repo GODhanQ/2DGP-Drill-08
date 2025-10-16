@@ -40,8 +40,23 @@ class AutoRun:
 
     def do(self):
         self.boy.frame = (self.boy.frame + 1) % 8
-        if get_time() - self.boy.wait_time > 2.0:
+        self.boy.x += self.boy.dir * self.speed_factor
+        self.scale_factor += 1
+        self.scale_factor += 1
+
+        if get_time() - self.start_time > 5.0:
             self.boy.state_machine.handle_state_event(('TIME_OUT', None))
+
+        self.boy.x += self.boy.dir * self.speed_factor
+        self.boy.y += 0.5
+        if self.boy.x >= 800:
+            self.boy.x = 800
+            self.boy.dir *= -1
+            self.boy.face_dir *= -1
+        elif self.boy.x <= 0:
+            self.boy.x = 0
+            self.boy.dir *= -1
+            self.boy.face_dir *= -1
 
     def draw(self):
         if self.boy.face_dir == 1: # right
