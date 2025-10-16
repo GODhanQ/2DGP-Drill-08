@@ -25,6 +25,9 @@ class AutoRun:
 
     def __init__(self, boy):
         self.boy = boy
+        self.scale_factor = 100
+        self.speed_factor = 5
+        self.start_time = get_time()
 
     def enter(self, e):
         self.boy.dir = 1
