@@ -2,6 +2,7 @@ from pico2d import *
 from boy import Boy
 from grass import Grass
 
+# Drill #8 제출 - 2024180014 민현규
 
 # Game object class here
 
