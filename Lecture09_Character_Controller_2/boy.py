@@ -29,6 +29,11 @@ class AutoRun:
         self.scale_factor = 100
         self.speed_factor = 5
         self.start_time = get_time()
+        if self.boy.dir == 0:
+            if self.boy.face_dir == 1:
+                self.boy.dir = 1
+            elif self.boy.face_dir == -1:
+                self.boy.dir = 0
 
     def exit(self, e):
         self.scale_factor = 100
