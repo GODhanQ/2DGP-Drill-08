@@ -22,14 +22,12 @@ def Akey_up(e):
     return e[0] == 'INPUT' and e[1].type == SDL_KEYUP and e[1].key == SDLK_a
 
 class AutoRun:
-
     def __init__(self, boy):
         self.boy = boy
-        self.scale_factor = 100
-        self.speed_factor = 5
 
     def enter(self, e):
-        self.boy.dir = 1
+        self.scale_factor = 100
+        self.speed_factor = 5
         self.start_time = get_time()
 
     def exit(self, e):
@@ -47,23 +45,25 @@ class AutoRun:
         if get_time() - self.start_time > 5.0:
             self.boy.state_machine.handle_state_event(('TIME_OUT', None))
 
+        if self.boy.dir == 1: self.boy.face_dir = 1
+
         self.boy.x += self.boy.dir * self.speed_factor
         self.boy.y += 0.5
         if self.boy.x >= 800:
             self.boy.x = 800
-            self.boy.dir *= -1
-            self.boy.face_dir *= -1
+            self.boy.dir = -1
+            self.boy.face_dir = -1
         elif self.boy.x <= 0:
             self.boy.x = 0
-            self.boy.dir *= -1
-            self.boy.face_dir *= -1
+            self.boy.dir = 1
+            self.boy.face_dir = 1
 
     def draw(self):
         if self.boy.face_dir == 1: # right
-            self.boy.image.clip_draw(self.boy.frame * 100, 300, 100, 100,
+            self.boy.image.clip_draw(self.boy.frame * 100, 100, 100, 100,
                                      self.boy.x, self.boy.y, self.scale_factor, self.scale_factor)
         else: # face_dir == -1: # left
-            self.boy.image.clip_draw(self.boy.frame * 100, 200, 100, 100,
+            self.boy.image.clip_draw(self.boy.frame * 100, 0, 100, 100,
                                      self.boy.x, self.boy.y, self.scale_factor, self.scale_factor)
 
 
@@ -121,7 +121,9 @@ class Idle:
         self.boy = boy
 
     def enter(self, e):
-        self.boy.dir = 1
+        if self.boy.dir == 1: self.boy.dir = 1
+        elif self.boy.dir == -1: self.boy.dir = -1
+        elif self.boy.dir == 0: self.boy.dir = 1
         self.boy.wait_time = get_time()
 
     def exit(self, e):
